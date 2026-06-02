@@ -13,7 +13,7 @@ public class Server {
         ServerSocket socket = new ServerSocket(port);
         socket.setSoTimeout(20000);
         while(true){
-            System.out.println("Server is listening on thr port: "+port);
+            System.out.println("Server is listening on the port: "+port);
             Socket acceptedConnection = socket.accept();
             System.out.println("Connected to "+acceptedConnection.getRemoteSocketAddress());
             PrintWriter toClient = new PrintWriter(acceptedConnection.getOutputStream(), true);
